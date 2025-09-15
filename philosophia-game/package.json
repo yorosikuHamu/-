@@ -4,13 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 0.0.0.0 --port 5174",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
     "@types/uuid": "^10.0.0",
+    "express": "^5.1.0",
     "pm2": "^6.0.10",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",

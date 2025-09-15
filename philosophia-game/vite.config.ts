@@ -7,6 +7,15 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     port: 5174,
-    allowedHosts: 'all'
+    strictPort: true,
+    cors: true,
+    allowedHosts: 'all',
+    hmr: {
+      host: '0.0.0.0',
+      port: 5174
+    }
+  },
+  define: {
+    'process.env.DANGEROUSLY_DISABLE_HOST_CHECK': '"true"'
   }
 })
